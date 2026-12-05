@@ -1,6 +1,6 @@
 FROM docker.io/library/node:lts-bookworm-slim@sha256:c54438ba7af5c051f986abcbd084d07111a0c442343f3c27941806a4dddcb57c AS node
 
-FROM docker.io/library/buildpack-deps:26.10@sha256:6293c257b0fbcd30ba8142f7991d15f93228df6f4877a2ee141aee7281ba4ff8
+FROM docker.io/library/buildpack-deps:26.10@sha256:da8f1c334df34d46269e270b66735fa4ec241670affc0f457238db6cdbc0511c
 
 RUN export DEBIAN_FRONTEND=noninteractive \
     && apt-get update \
