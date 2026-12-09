@@ -1,4 +1,4 @@
-FROM docker.io/library/node:lts-bookworm-slim@sha256:c54438ba7af5c051f986abcbd084d07111a0c442343f3c27941806a4dddcb57c AS node
+FROM docker.io/library/node:lts-bookworm-slim@sha256:4a5807762790d6e489c993634938788d597859e636be4c5219f4f3690119ba2f AS node
 
 FROM docker.io/library/buildpack-deps:26.10@sha256:da8f1c334df34d46269e270b66735fa4ec241670affc0f457238db6cdbc0511c
 
