@@ -50,8 +50,8 @@ RUN if id -un "${APP_UID}" >/dev/null 2>&1; then \
     && echo "${APP_USER} ALL=(ALL) NOPASSWD:ALL" | install -m 0440 /dev/stdin /etc/sudoers.d/nopasswd \
     # group-writable so an arbitrary-UID `docker run --user` can self-register in /etc/passwd at startup
     && chmod g+w /etc/passwd \
-    && mkdir -p "${HOME}/Projects" \
-    && chown ${APP_USER}:${APP_GID} "${HOME}/Projects"
+    && install -d -m 700 -o ${APP_USER} -g ${APP_GID} "${HOME}/.ssh" \
+    && install -d -m 755 -o ${APP_USER} -g ${APP_GID} "${HOME}/Projects"
 
 RUN export DEBIAN_FRONTEND=noninteractive \
     && apt-get update \
