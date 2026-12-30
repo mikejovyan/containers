@@ -1,5 +1,5 @@
 FROM docker.io/tonistiigi/binfmt:latest@sha256:400a4873b838d1b89194d982c45e5fb3cda4593fbfd7e08a02e76b03b21166f0 AS binfmt
-FROM quay.io/podman/stable:v6.2.1@sha256:64b7c2dea31cb05d9a1adb07415949b266fd9381e85fa0ac168714ed74c227da
+FROM quay.io/podman/stable:v6.2.1@sha256:d444a2600621a0e81e26259fcb79addb4bcf57a64376ce32d91410aa31e28927
 
 # needed or QEMU drops argv[0], breaking busybox dispatch
 ENV QEMU_PRESERVE_ARGV0=1
